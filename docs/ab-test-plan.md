@@ -3,7 +3,7 @@
 Two tests, one at a time, run on the coded prototype — not on live traffic, because
 there is no live traffic.
 
-Run this **after** `docs/usability-test-plan.md`, not alongside it. That plan is where
+This runs **after** `docs/usability-test-plan.md`, not alongside it. That plan is where
 comprehension problems and real bugs get caught and fixed; running the A/B test on an
 unfixed prototype just measures the same confusion twice, under two different screens.
 
@@ -31,14 +31,14 @@ What a listener sees when the community tab opens.
 **Measure:** share entering a community; share opening the post composer; share saving
 a gig to their calendar.
 
-Run Test 1 in week one and Test 2 in week two. Running both at once on this sample size
+Test 1 runs in week one, Test 2 in week two. Running both at once on this sample size
 makes neither readable.
 
 ## How assignment works
 
-**Randomise within each channel, never by channel.** One link. A cookie assigns 50/50
-on first visit and persists. A `?src=` parameter on the link tags where the person came
-from, for segmentation only — it must never decide the variant.
+**Assignment is randomised within each channel, never by channel.** One link. A cookie
+assigns 50/50 on first visit and persists. A `?src=` parameter on the link tags where
+the person came from, for segmentation only — it never decides the variant.
 
 Assigning Reddit to A and the Kingston society to B would measure the difference
 between Reddit users and Kingston students, not the difference between the designs.
@@ -64,17 +64,17 @@ back to variants. PostHog avoids that and is already in the stack.)
 
 | Channel | Approximate reach |
 |---|---|
-| Reddit — r/indieheads, r/UKmusic, r/emergingmusicians, relevant city subs | post once, follow the rules of each sub |
-| Indie/DIY music Discords and forums (Bandcamp community spaces, genre-specific servers) | ask mods first; smaller and stricter about outside links than Reddit |
-| Kingston band and music societies, Kingston Hill campus | supplementary only — keep this small so the sample doesn't skew back toward students, per the `docs/research.md` caveat on the n=37 survey |
+| Reddit — r/indieheads, r/UKmusic, r/emergingmusicians, relevant city subs | one post, following the rules of each sub |
+| Indie/DIY music Discords and forums (Bandcamp community spaces, genre-specific servers) | mods asked first; smaller and stricter about outside links than Reddit |
+| Kingston band and music societies, Kingston Hill campus | supplementary only, kept small so the sample doesn't skew back toward students, per the `docs/research.md` caveat on the n=37 survey |
 
-Target 40+ completed sessions per test, primarily from Reddit and indie-music
-communities — same pool as `docs/usability-test-plan.md` recruits from, so the two
-samples are comparable. Post the same single link everywhere.
+The target is 40+ completed sessions per test, primarily from Reddit and indie-music
+communities — the same pool `docs/usability-test-plan.md` recruits from, so the two
+samples stay comparable. The same single link is posted everywhere.
 
 ## The honest caveat
 
 40 sessions split across two arms is **directional, not conclusive**. Detecting a 10
 percentage-point lift on a 40% baseline at conventional power needs roughly 400 per
-arm. Report this as "variant B looked better on this small sample" and let the
-usability sessions explain *why* — that is where the actual insight comes from.
+arm. This gets reported as "variant B looked better on this small sample," with the
+usability sessions left to explain *why* — that is where the actual insight comes from.

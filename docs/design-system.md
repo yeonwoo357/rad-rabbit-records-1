@@ -20,8 +20,8 @@ Defined as custom properties on `:root` in `index.html`.
 | `--muted` | `#9b8577` | Secondary text |
 
 Community screens carry a `cui` class that adds a second layer: `--accent` (orange),
-`--hi` (blue), `--live` (red), `--s2` (`#231d1a`). Style community components through
-those, not through the base tokens, so the tab can be retuned on its own.
+`--hi` (blue), `--live` (red), `--s2` (`#231d1a`). Community components are styled
+through those, not through the base tokens, so the tab can be retuned on its own.
 
 ## Type
 

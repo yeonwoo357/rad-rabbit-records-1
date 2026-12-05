@@ -12,9 +12,9 @@ on the communities they sit in — never on play counts, charts or paid placemen
 **Visibility is never for sale and never ranked by popularity.**
 
 No ads, no sponsored placement, no promoted posts, no pay-to-rank, no editorial slots
-for money. Paid artist tiers sell tools, data and capacity only. If a change would let
-money or play counts decide who gets seen, it is the wrong change — say so instead of
-building it.
+for money. Paid artist tiers sell tools, data and capacity only. A change that would
+let money or play counts decide who gets seen is the wrong change, flagged rather than
+built.
 
 This is not a style preference. It is the product's reason to exist (see
 `docs/research.md`: 60% of UK streams go to the top 0.4% of artists) and it is what the
@@ -31,11 +31,11 @@ docs/           research, personas, flow, design system, pricing, A/B test plan
 
 ## Running it
 
-Open `index.html` in a browser, or `npm run dev` for a local server
-(`npx serve .` — needed only if you add features that require http://).
+`index.html` opens directly in a browser. `npm run dev` runs a local server
+(`npx serve .`), useful only once a feature needs `http://`.
 
-There is no build step and no package to install. Keep it that way unless we agree
-otherwise: the point of one file is that a tester can open it anywhere and a designer
+There is no build step and no package to install. That stays true unless it's agreed
+otherwise: the point of one file is that a tester can open it anywhere, and a designer
 can edit it without a toolchain.
 
 ## How the code is organised
@@ -44,7 +44,7 @@ can edit it without a toolchain.
 and one IIFE `<script>` holding everything else.
 
 **State.** A single object `S` (line ~465). Persisted to `localStorage` under the key
-`rrr.v1` by `save()` / `load()` — both wrapped in try/catch, and the app must render
+`rrr.v1` by `save()` / `load()` — both wrapped in try/catch, and the app renders
 correctly when storage is empty or throws.
 
 **Screens.** Every screen is a `<section class="screen" id="s-NAME">` inside `#screens`,
@@ -52,23 +52,23 @@ absolutely positioned, shown by toggling the `hidden` attribute. One render func
 screen, named `vName(el)`, which sets `el.innerHTML`. `go(name)` switches screens and
 pushes to the in-memory `history` array; `back()` pops it.
 
-**Adding a screen takes four edits.** Miss one and it silently does nothing:
+**A new screen needs four edits.** Missing one means it silently does nothing:
 1. a `<section class="screen" id="s-NAME" hidden></section>` in the markup
 2. the name in `SCREENS`
 3. `NAME: vName` in the map inside `render()`
-4. the name in the chrome list inside `go()` if the tab bar and mini player should show
+4. the name in the chrome list inside `go()`, if the tab bar and mini player are meant to show
 
 **Events.** One delegated `click` listener with a long `closest()` selector, then a chain
-of `if (d.something)` branches. A new `data-*` attribute must be added **to both** the
-selector string and the handler chain. Same pattern for `input` and `keydown`.
+of `if (d.something)` branches. A new `data-*` attribute belongs in both the selector
+string and the handler chain. The same pattern applies to `input` and `keydown`.
 
 **Covers.** There are no album-art image files. `coverCss(i)` builds a deterministic CSS
-gradient per artist from `PAIRS`. This is on purpose: real covers and press photos are
-other people's copyright, and the app is a prototype. Do not add real artwork, real
-artist names, or photographs of real musicians.
+gradient per artist from `PAIRS`. That's deliberate: real covers and press photos are
+other people's copyright, and the app is a prototype. Real artwork, real artist names,
+and photographs of real musicians stay out of it.
 
-**Icons.** The `ICON` map of SVG path data plus `svg(name, size)`. Add new icons there,
-stroke-based, 24×24 viewBox.
+**Icons.** The `ICON` map of SVG path data plus `svg(name, size)`. New icons go there,
+stroke-based, on a 24×24 viewBox.
 
 **Community tab.** The screens `community`, `acom`, `gigs` and `csearch` carry an extra
 `cui` class, which scopes a second layer of tokens (`--accent`, `--hi`, `--live`, `--s2`)
@@ -99,10 +99,10 @@ step.
   to nothing by the flex column.
 - `#stage` needs an explicit `height:100%` at phone width, or `#device`'s grid rows
   collapse and every screen renders at zero height.
-- Playback is **simulated** — a timer advances a progress bar. There is no audio and the
-  player says so. Do not fake it more convincingly than that.
+- Playback is **simulated** — a timer advances a progress bar. There is no audio, and the
+  player says so, without being faked more convincingly than that.
 - Shuffle is real: it reorders the queue with Fisher–Yates and restores track order when
-  switched off. Keep it real.
+  switched off, and stays that way.
 
 ## Status
 
@@ -115,8 +115,8 @@ Not built: real audio, real accounts, payments, the subscription tiers in
 
 ## Working on this project
 
-- Keep the tone of the copy: plain, specific, no marketing voice. "Found, not pushed",
-  not "Discover your next favourite artist".
-- Invented artists only, with UK and Korean scene detail. The 12 in `ARTISTS` are fiction.
-- When quoting research, use the numbers in `docs/research.md` and keep their caveats
-  attached. The survey is n=37 and 76% students — it is directional, not representative.
+- The tone of the copy stays plain and specific, with no marketing voice — "Found, not
+  pushed", not "Discover your next favourite artist".
+- Artists are invented only, with UK and Korean scene detail. The 12 in `ARTISTS` are fiction.
+- Research quoted elsewhere uses the numbers in `docs/research.md`, with their caveats
+  attached. The survey is n=37 and 76% students — directional, not representative.

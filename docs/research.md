@@ -7,8 +7,8 @@ rely on, with the caveats attached.
 
 ## The rule
 
-**The problem is well evidenced. The solution is not.** Do not write copy, slides or
-code comments that claim mood-based or community-led discovery produces fairer exposure.
+**The problem is well evidenced. The solution is not.** Copy, slides and code comments
+make no claim that mood-based or community-led discovery produces fairer exposure.
 Nobody has measured that — not this project, and not any of the seventeen comparable
 platforms reviewed in the report. The honest framing is that this app is a test of that
 idea, not proof of it.
