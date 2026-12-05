@@ -27,8 +27,8 @@ across the whole platform. On a pooled model the top 0.4% of artists take over 6
 UK streams (CMA, 2022). Here, a listener who played five small bands in a month splits
 £2.09 between those five.
 
-Be honest about the limit: at small scale this is pennies. Early on the product is the
-**statement** — a monthly breakdown of where the money went — not the amount.
+Honesty about the limit matters: at small scale this is pennies. Early on, the product
+is the **statement** — a monthly breakdown of where the money went — not the amount.
 
 ## Artist
 
@@ -44,7 +44,7 @@ Be honest about the limit: at small scale this is pennies. Early on the product 
 
 ### What money cannot buy
 
-Put this list on the artist sign-up page, verbatim:
+This list appears on the artist sign-up page, verbatim:
 
 > Search ranking · odds of being picked by Spin · feed position · editorial picks ·
 > placement in community recommendations.

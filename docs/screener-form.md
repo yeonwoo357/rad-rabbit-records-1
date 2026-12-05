@@ -1,19 +1,19 @@
 # Screener form
 
-Pre-booking screener for `docs/usability-test-plan.md`. Build this as a Google
-Form (same tool the n=37 survey in `docs/research.md` used) and post only the
-form link to Reddit/Discord — never a booking link directly, and never a link
-to a recorded session.
+Pre-booking screener for `docs/usability-test-plan.md`. Built as a Google
+Form (the same tool the n=37 survey in `docs/research.md` used), with only
+the form link posted to Reddit/Discord — never a booking link directly, and
+never a link to a recorded session.
 
 Why a form instead of a live Artifact: screening and booking needs to work for
 anonymous strangers clicking a link from Reddit, who have no claude.ai account
 and no write access to an app's data store. A plain form has no such sign-in
 requirement, so it's the only reliable option for this audience.
 
-Set the form to **collect email addresses** (for scheduling) but turn off
-"Limit to 1 response" if you want to let someone re-submit after a mistake.
-Don't make any question here publicly visible as a results summary — keep
-responses private to the researcher.
+The form is set to **collect email addresses** (for scheduling), with "Limit
+to 1 response" turned off so someone can re-submit after a mistake. No
+question here is made publicly visible as a results summary — responses stay
+private to the researcher.
 
 ## Intro text (top of form)
 
@@ -37,9 +37,9 @@ responses private to the researcher.
 
 2. **Where did you see this?** (dropdown, required)
    Options: Reddit — r/indieheads · Reddit — r/UKmusic · Reddit — r/emergingmusicians · Reddit — other subreddit · Discord/forum · Kingston society/campus · Other
-   (Lets you track which channel actually produces testers, same spirit as the
-   `?src=` tagging in `docs/ab-test-plan.md`, done manually here since this is
-   pre-screening, not in-app analytics.)
+   (This tracks which channel actually produces testers, the same spirit as
+   the `?src=` tagging in `docs/ab-test-plan.md`, done manually here since
+   this is pre-screening, not in-app analytics.)
 
 3. **Do you listen to music most days?** (yes/no, required)
 
@@ -47,23 +47,24 @@ responses private to the researcher.
    live show by an artist with roughly under 50,000 monthly listeners?**
    (yes/no, required)
    This is the core fit question — see `docs/usability-test-plan.md`'s
-   screener criteria. "Yes" is what we're looking for.
+   screener criteria. "Yes" is the answer being looked for.
 
 5. **Which best describes you?** (multiple choice, required)
    - I mainly listen
    - I post/release music myself
    - Both
-   If "post/release music myself" or "Both" is selected, show question 6
-   (Google Forms: set this as a section-branching question).
+   Selecting "post/release music myself" or "Both" reveals question 6
+   (Google Forms: set as a section-branching question).
 
 6. *(conditional — shown only if Q5 ≠ "I mainly listen")*
    **Roughly how many monthly listeners does your music get?**
    (multiple choice: Under 1,000 · 1,000–10,000 · 10,000–50,000 · Over 50,000)
-   We want one artist-role tester under ~10,000; this routes them correctly.
+   One artist-role tester under ~10,000 is the target; this routes them
+   correctly.
 
 7. **Do you design, build, or research digital products as part of your job
    or degree?** (yes/no, required)
-   "Yes" doesn't disqualify automatically, but we'll prioritize "no" answers —
+   "Yes" doesn't disqualify automatically, but "no" answers get priority —
    see the expert-bias note in `docs/usability-test-plan.md`.
 
 8. **Could you do a ~30-minute video or voice call, with your screen shared?**
@@ -92,21 +93,22 @@ responses private to the researcher.
     research purposes only, that my data will be anonymized in any write-up,
     and that I can stop at any time."
 
-## Selection logic (do this manually, not in the form)
+## Selection logic (manual, not built into the form)
 
-Prioritize responses that are:
+Responses get priority when they're:
 - Q4 = yes, Q3 = yes, Q8 = yes
-- Q7 = no (fill non-expert slots first; a "yes" here is fine as a backup if
-  slots are hard to fill)
+- Q7 = no (non-expert slots filled first; a "yes" here still works as a
+  backup if slots are hard to fill)
 - At least one Q5 = "post/release music myself" or "Both," with Q6 under
   10,000, reserved for the artist-role slot in `docs/usability-test-plan.md`
 
-Don't message anyone a rejection. Just contact the n=6–8 selected and let the
-rest go unanswered — this is a small student study, not a service with an SLA,
-and a "sorry, not selected" message to a stranger on Reddit buys nothing.
+No rejection message goes out to anyone — only the n=6–8 selected get
+contacted, and the rest go unanswered. This is a small student study, not a
+service with an SLA, and a "sorry, not selected" message to a stranger on
+Reddit buys nothing.
 
 ## After building the form
 
-Post only the form link (not the Google Form's results view) to the channels
-listed in `docs/usability-test-plan.md` → Recruiting channels, respecting each
-community's self-promotion/research rules.
+Only the form link (not the Google Form's results view) gets posted to the
+channels listed in `docs/usability-test-plan.md` → Recruiting channels, with
+each community's self-promotion/research rules respected.

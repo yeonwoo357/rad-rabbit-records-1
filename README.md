@@ -9,7 +9,6 @@
   Final-year Design &amp; Marketing project · Kingston School of Art · 2026/27
   <br>
   <a href="https://lovable.dev/preview/84NMgwokntqbHeoj6rmwaioU3YohNCZl">Live prototype</a> ·
-  <a href="https://www.figma.com/slides/ltk70GbEGkMyfAng4DK4bR">Figma pitch deck</a> ·
   <a href="#try-it-yourself">Run it locally</a>
 </p>
 
@@ -206,10 +205,10 @@ cd rad-rabbit-records
 npm run dev     # npx serve . — or just double-click index.html
 ```
 
-What you'll see: splash → create account or log in (any email, any 6-character
+A run moves: splash → create account or log in (any email, any 6-character
 password, or **Continue as guest**) → three how-to pages → listener or artist role →
-pick at least three moods → the app. Progress is kept in `localStorage`, so a
-refresh resumes where you left off; **Restart** under the phone (desktop only)
+at least three moods → the app. Progress is kept in `localStorage`, so a
+refresh resumes from the same point; **Restart** under the phone (desktop only)
 clears it.
 
 ## Documentation
@@ -230,7 +229,7 @@ clears it.
 ## Stack
 
 Single `index.html` — markup, one `<style>` block, one vanilla-JS IIFE. No
-framework, no bundler, no build step: open it anywhere, edit it without a
+framework, no bundler, no build step: it opens anywhere and is edited without a
 toolchain. State lives in one object, persisted to `localStorage`.
 
 ---
