@@ -8,7 +8,7 @@
 <p align="center">
   Final-year Design &amp; Marketing project · Kingston School of Art · 2026/27
   <br>
-  <a href="[https://rad-rabbit-records.netlify.app]">Live prototype</a> ·
+  <a href="https://rad-rabbit-records.netlify.app">Live prototype</a> ·
   <a href="#try-it-yourself">Run it locally</a>
 </p>
 
