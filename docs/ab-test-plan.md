@@ -1,8 +1,5 @@
 # A/B test plan
 
-Two tests, one at a time, run on the coded prototype — not on live traffic, because
-there is no live traffic.
-
 This runs **after** `docs/usability-test-plan.md`, not alongside it. That plan is where
 comprehension problems and real bugs get caught and fixed; running the A/B test on an
 unfixed prototype just measures the same confusion twice, under two different screens.
