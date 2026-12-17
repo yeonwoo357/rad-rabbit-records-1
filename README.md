@@ -8,6 +8,8 @@
 <p align="center">
   Final-year Design &amp; Marketing project · Kingston School of Art · 2026/27
   <br>
+  6-person team project — this repo covers the UX/UI design and front-end prototype
+  <br>
   <a href="https://rad-rabbit-records.netlify.app">Live prototype</a> ·
   <a href="#try-it-yourself">Run it locally</a>
 </p>
@@ -84,6 +86,12 @@ Three things carry the whole product:
 
 ## A visual tour
 
+Screens below are from the [live build](https://rad-rabbit-records.netlify.app) — the
+version that came out the other side of the usability round in **Process**, below.
+The dark, single-file prototype in this repo (`index.html`) is the earlier build those
+tests actually ran against; it stays here unchanged because the point of including it
+is the working source, not a redesign that matches the final visuals pixel for pixel.
+
 <table>
 <tr>
 <td align="center"><img src="docs/screenshots/01-splash.jpg" width="190"><br><sub>Splash</sub></td>
@@ -92,16 +100,15 @@ Three things carry the whole product:
 <td align="center"><img src="docs/screenshots/05-spin.jpg" width="190"><br><sub>Spin</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="docs/screenshots/06-search.jpg" width="190"><br><sub>Search</sub></td>
+<td align="center"><img src="docs/screenshots/06-search.jpg" width="190"><br><sub>Genre page</sub></td>
 <td align="center"><img src="docs/screenshots/07-artist.jpg" width="190"><br><sub>Artist page</sub></td>
-<td align="center"><img src="docs/screenshots/08-community.jpg" width="190"><br><sub>Community feed</sub></td>
+<td align="center"><img src="docs/screenshots/08-community.jpg" width="190"><br><sub>Community meet-ups</sub></td>
 <td align="center"><img src="docs/screenshots/09-gigs.jpg" width="190"><br><sub>Gigs</sub></td>
 </tr>
 </table>
 
-No album art in these screens is real: `coverCss()` builds a deterministic gradient
-per artist, because real covers and press photos are someone else's copyright, and
-every artist, track and gig here is invented.
+Every artist, track, gig and quote shown is invented for the prototype — none of it
+names or depicts a real musician.
 
 ## How it works — service blueprint
 
@@ -115,8 +122,10 @@ every artist, track and gig here is invented.
 
 ## Design system
 
-Dark-only by deliberate choice — one visual world, so there's no light theme to keep
-in step. Archivo (400–900) for everything, DM Mono for labels, counts and timestamps.
+This repo's prototype is dark-only by deliberate choice — one visual world, so there
+is no light theme to keep in step. Archivo (400–900) for everything, DM Mono for
+labels, counts and timestamps. The live build moved to a light-first theme with a
+dark-mode toggle after testing; the tokens below describe the code in this repo.
 
 | Token | Value | Use |
 |---|---|---|
@@ -149,16 +158,20 @@ A/B test plan (not yet run)
 ```
 
 **Usability testing.** Recruited through Reddit (r/indieheads, r/UKmusic and
-similar), using a self-hosted build that posts results straight to a Google Form —
-see [`usability-test/README.md`](usability-test/README.md) for how that was wired
-up, and [`docs/reddit-recruitment-plan.md`](docs/reddit-recruitment-plan.md) for the
-recruiting post itself. Headline findings:
+similar) — see [`docs/reddit-recruitment-plan.md`](docs/reddit-recruitment-plan.md) for
+the recruiting post — and run against a self-hosted build that posts results straight
+to a Google Form; see [`usability-test/README.md`](usability-test/README.md) for how
+that was wired up. 19 sessions, two tasks:
 
-- **Artist search works** — nearly everyone completed the task.
-- **The in-app calendar was the one real failure point** — flagged for a fix before
-  any further testing round.
-- Self-reported ease scores didn't line up with completion times closely enough to
-  trust on their own; task completion and think-aloud comments carried more weight.
+| Task | Result | What testers said |
+|---|---|---|
+| Find one artist in a genre | 9 of 19 skipped the genres tab entirely; 12s average once someone used it | *"Hard to tell what the music sounds like from the genre name alone."* |
+| Join a community, save a gig | Only 8 of 19 reached "my calendar"; 95s average — the slowest task of the round | *"The community feels like one-way talk from fans."* |
+
+Both fed straight into the next build: genre pages gained a plain-language
+description and "listen for" tags instead of a bare name, and community gained a
+dedicated meet-ups feed — including paid listening parties, so artists have a way to
+earn beyond streams — instead of one flat feed.
 
 Full plan and task list: [`docs/usability-test-plan.md`](docs/usability-test-plan.md).
 
@@ -200,8 +213,8 @@ A/B variants, uploads, moderation, notifications.
 One file, no build step, no dependencies.
 
 ```bash
-git clone https://github.com/899n624kry-dev/rad-rabbit-records.git
-cd rad-rabbit-records
+git clone https://github.com/yeonwoo357/rad-rabbit-records-1.git
+cd rad-rabbit-records-1
 npm run dev     # npx serve . — or just double-click index.html
 ```
 
@@ -234,5 +247,5 @@ toolchain. State lives in one object, persisted to `localStorage`.
 
 ---
 
-<sub>Built by <a href="https://github.com/899n624kry-dev">@899n624kry-dev</a>. All
+<sub>Built by <a href="https://github.com/yeonwoo357">@yeonwoo357</a>. All
 artists, covers, gigs and quotes are invented for this prototype.</sub>
