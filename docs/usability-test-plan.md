@@ -31,7 +31,7 @@ not as if the premise were proven.
 2. Does anyone read Spin, mood-matched Home, or the artist page as "this is
    what's popular" rather than "this is picked for your mood, at random"? If
    so, the core positioning is failing silently, and that's a critical finding,
-   not a minor one — see the one rule in `CLAUDE.md`.
+   not a minor one — see the one rule in `README.md`.
 3. Where do people actually get stuck, mis-tap, or give up, independent of
    what was assumed when the app was built?
 4. Do testers distinguish artist subscriptions (tools/data) from "paying to be
@@ -144,8 +144,8 @@ After the full session:
   wrong taps or backtracks
 - Verbatim quotes for the comprehension and positioning questions — these
   matter more than the task metrics for this particular app
-- Any bug or dead-end hit by accident (e.g. a screen that doesn't render
-  because of the four-edit-screen gotcha in `CLAUDE.md` — these count as bugs
+- Any bug or dead-end hit by accident (e.g. a screen that silently fails to
+  render because a new-screen wiring step was missed — these count as bugs
   to fix, not as usability findings about the user)
 
 ## Synthesis and what happens next

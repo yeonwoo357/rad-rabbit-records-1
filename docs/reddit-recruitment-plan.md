@@ -70,9 +70,9 @@ whatever order they answer.
 
 ## Post copy
 
-Plain tone, matching `CLAUDE.md`'s rule for this project: specific, no
-marketing voice. The bracketed demographic tag is adjusted per sub (required
-for r/SampleSize, optional elsewhere).
+Plain tone, matching this project's rule: specific, no marketing voice. The
+bracketed demographic tag is adjusted per sub (required for r/SampleSize,
+optional elsewhere).
 
 **Title**
 > Testing a prototype music discovery app that doesn't rank by plays or charts — 15 min, student project (Music listeners 18+)

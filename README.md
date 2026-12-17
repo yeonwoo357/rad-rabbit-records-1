@@ -228,7 +228,6 @@ clears it.
 
 | File | What it holds |
 |---|---|
-| [`CLAUDE.md`](CLAUDE.md) | Project brief and code conventions |
 | [`docs/product.md`](docs/product.md) | What the app is, who for, what it deliberately is not |
 | [`docs/research.md`](docs/research.md) | The evidence, the survey, and what is *not* evidenced |
 | [`docs/user-flow.md`](docs/user-flow.md) | The listener flow, screen by screen |
