@@ -161,19 +161,25 @@ A/B test plan (not yet run)
 similar) — see [`docs/reddit-recruitment-plan.md`](docs/reddit-recruitment-plan.md) for
 the recruiting post — and run against a self-hosted build that posts results straight
 to a Google Form; see [`usability-test/README.md`](usability-test/README.md) for how
-that was wired up. 19 sessions, two tasks:
+that was wired up. 13 sessions received, 11 included (2 tapped "Done" on a task
+without touching it, so their timings are unreliable), two tasks each:
 
-| Task | Result | What testers said |
+| Task | Result | What a tester said |
 |---|---|---|
-| Find one artist in a genre | 9 of 19 skipped the genres tab entirely; 12s average once someone used it | *"Hard to tell what the music sounds like from the genre name alone."* |
-| Join a community, save a gig | Only 8 of 19 reached "my calendar"; 95s average — the slowest task of the round | *"The community feels like one-way talk from fans."* |
+| Find one artist in a genre | 10 of 11 completed it, median 11.5s. 5 of 11 skipped the genre step and went straight to an artist from Home — a route the task didn't expect, not a failure | *"I completed this task quickly because I had already seen the Saved artists section in the previous task."* |
+| Join a community, save a gig, find it in "my calendar" | Only 7 of 11 reached "my calendar" (2 gave up); 8 of 11 looked in Profile for it first; slowest single step took 95s | *"I thought the calendar was in my profile, so it took me a while to find it."* |
 
-Both fed straight into the next build: genre pages gained a plain-language
-description and "listen for" tags instead of a bare name, and community gained a
-dedicated meet-ups feed — including paid listening parties, so artists have a way to
-earn beyond streams — instead of one flat feed.
+**My calendar is the one real failure point** — lowest completion, slowest and
+most-tapped step, most people looked for it in the wrong place, and it was the
+most-cited problem in both the feature-choice question and the comments. The
+next build's dedicated meet-ups feed — with its own tab, not buried in a
+sidebar — is a direct response. Self-reported ease scores (1–7) didn't line up
+with actual completion: several fast sessions were rated "very difficult" and
+several failures "easy", so they're reported here only as a caveat, not a metric.
 
 Full plan and task list: [`docs/usability-test-plan.md`](docs/usability-test-plan.md).
+Raw (anonymised) sessions and the script that recomputes the numbers above:
+[`analysis/usability_analysis.py`](analysis/usability_analysis.py).
 
 **A/B test, planned but not run.** Two questions, one at a time: which route gets a
 listener to an artist page fastest (Spin vs. Search vs. the Home mood row), and what
@@ -237,6 +243,7 @@ clears it.
 | [`docs/usability-test-plan.md`](docs/usability-test-plan.md) | Sessions, tasks, what was measured |
 | [`docs/reddit-recruitment-plan.md`](docs/reddit-recruitment-plan.md) | How participants were recruited |
 | [`docs/screener-form.md`](docs/screener-form.md) | The screener used to qualify testers |
+| [`analysis/`](analysis/) | Python script that recomputes the usability-test figures from the raw session export |
 
 ## Stack
 
