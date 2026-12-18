@@ -1,8 +1,9 @@
--- Recomputes the numbers in README.md's Process section with SQL instead
--- of Python. Run against the database build_db.py produces:
+-- Recomputes the numbers in README.md's Process section from the raw
+-- usability-test data. Run against the database load.sql builds, from
+-- inside analysis/:
 --
---   python3 analysis/build_db.py
---   sqlite3 analysis/usability.db < analysis/queries.sql
+--   sqlite3 < load.sql
+--   sqlite3 usability.db < queries.sql
 --
 -- SQLite has no MEDIAN() aggregate, so each median below uses the usual
 -- ORDER BY / LIMIT / OFFSET trick: sort the values, then take the middle
