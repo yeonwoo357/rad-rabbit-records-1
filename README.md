@@ -174,8 +174,8 @@ with actual completion: several fast sessions were rated "very difficult" and
 several failures "easy", so they're reported here only as a caveat, not a metric.
 
 Full plan and task list: [`docs/usability-test-plan.md`](docs/usability-test-plan.md).
-Raw (anonymised) sessions and the script that recomputes the numbers above:
-[`analysis/usability_analysis.py`](analysis/usability_analysis.py).
+Raw (anonymised) sessions, a Python script and a SQL version that both
+recompute the numbers above from scratch: [`analysis/`](analysis/).
 
 **A/B test, planned but not run.** Two questions, one at a time: which route gets a
 listener to an artist page fastest (Spin vs. Search vs. the Home mood row), and what
@@ -233,7 +233,7 @@ clears it.
 | [`docs/usability-test-plan.md`](docs/usability-test-plan.md) | Sessions, tasks, what was measured |
 | [`docs/reddit-recruitment-plan.md`](docs/reddit-recruitment-plan.md) | How participants were recruited |
 | [`docs/screener-form.md`](docs/screener-form.md) | The screener used to qualify testers |
-| [`analysis/`](analysis/) | Python script that recomputes the usability-test figures from the raw session export |
+| [`analysis/`](analysis/) | Python and SQL, both recomputing the usability-test figures from the raw session export |
 
 ## Stack
 
