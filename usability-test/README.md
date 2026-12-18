@@ -1,68 +1,21 @@
-# Rad Rabbit — usability test build
+# Usability test build
 
-Same prototype as the published link, with the usability test built in.
-The difference: hosted here, the page can talk to Google, so a finished
-session **posts itself to the form**. The participant taps nothing and never
-sees a result code.
+A separate deployment of the same prototype with the test instrumentation
+built in, used for the Reddit-recruited round summarised in the main
+[`README.md`](../README.md).
 
-## 1. The form
+A finished session encodes its own results — steps reached, time, taps, the
+final rating and comments — and posts them in the background to a Google
+Form, so the participant never sees or copies a code. If sending fails
+(offline, form deleted), the page falls back to one **Send result** button
+that opens the form with the answer already filled in.
 
-A Google Form with **one** question, type **Paragraph (long answer)**,
-titled `Result code`. Nothing else.
+The form collects one long-answer field per response; the raw rows land in a
+connected Sheet. The app has its own decoder for them — a **View collected
+results** screen that parses the sheet's response column back into the
+three tables in [`analysis/`](../analysis/) (Sessions, Tasks, Steps), so the
+results don't have to be read by hand out of encoded text.
 
-In the form: **Responses → the green Sheets icon** creates the sheet the
-answers land in.
-
-## 2. The pre-filled link
-
-Form editor → **⋮ → Get pre-filled link** → `TEST` typed into the box →
-**Get link** → copied.
-
-It looks like:
-`https://docs.google.com/forms/d/e/1FAIpQL.../viewform?usp=pp_url&entry.123456789=TEST`
-
-## 3. Already wired
-
-`index.html` already carries the form link in `var FORM_PREFILL=...`, so
-automatic sending is on. Swapping the form means replacing that one string.
-
-## 4. Deploy
-
-From the project root:
-
-```
-npx vercel --prod
-```
-
-Or this folder dragged onto vercel.com/new. The result is a URL like
-`rad-rabbit-test.vercel.app` — that's the link that goes on Reddit.
-
-## What happens then
-
-A finished participant has the result posted to the form in the background,
-and the row appears in the sheet. No login, no code, no copying.
-
-If sending ever fails (offline, form deleted), the page falls back on its
-own: it shows one **Send result** button that opens the form with the answer
-already filled in, and the code only if the participant asks for it.
-
-## Getting the results out
-
-Two ways, both fine:
-
-- **From the sheet** — File → Download → Microsoft Excel. Raw rows, one JSON
-  per response.
-- **From the app** — **View collected results**, the sheet's response column
-  pasted into the paste box, then **Download Excel** for the parsed
-  three-sheet workbook (Steps / Tasks / Sessions). On this hosted build, the
-  sheet's link can also be pasted into *Remote participants*, which reads the
-  sheet itself, as long as the sheet is published to the web
-  (File → Share → Publish to web → CSV).
-
-## Getting to the results screen
-
-Participants never see it. Two ways in, for the researcher:
-
-- **Five quick taps** on the small "Rad Rabbit Records" label above the
-  "Usability test" heading (works everywhere, including the published artifact).
-- On this self-hosted copy, **`?results`** added to the address.
+The results screen is hidden from participants and reachable only by the
+researcher, through a non-obvious interaction, to keep it out of the tested
+flow.

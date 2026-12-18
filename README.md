@@ -11,7 +11,7 @@
   6-person team project — this repo covers the UX/UI design and front-end prototype
   <br>
   <a href="https://rad-rabbit-records.netlify.app">Live prototype</a> ·
-  <a href="#try-it-yourself">Run it locally</a>
+  <a href="#running-it">Run it locally</a>
 </p>
 
 ---
@@ -61,10 +61,6 @@ Three things carry the whole product:
    the most popular one, not the one that paid.
 3. **Communities.** Each artist has one: videos, gigs, the people who were at the
    last show. Reading is open; posting is for members.
-
-> Our **Rad Rabbit Records** helps **indie music fans and artists** who want
-> **fresh, independent talent and a sustainable fan community**, by **randomising
-> music discovery** and giving them **a space to build their own communities.**
 
 ## Who it's for
 
@@ -194,8 +190,7 @@ the product's claim is false. So the subscriptions sell tools and convenience, n
 reach:
 
 > Search ranking · odds of being picked by Spin · feed position · editorial picks ·
-> placement in community recommendations — **none of these change with a paid tier.
-> Ever.**
+> placement in community recommendations — **none of these change with a paid tier.**
 
 Listener tiers (free / £2.99 / £6.99) split 70% of a paid listener's fee across the
 artists *that listener actually played* — not pooled platform-wide, which is exactly
@@ -214,17 +209,12 @@ profile, profile editing, player with real shuffle.
 and the player says so), real accounts, payments, the subscription tiers above, the
 A/B variants, uploads, moderation, notifications.
 
-## Try it yourself
+## Running it
 
-One file, no build step, no dependencies.
+One file, no build step, no dependencies — `index.html` opens directly in a
+browser, or serves locally with any static file server.
 
-```bash
-git clone https://github.com/yeonwoo357/rad-rabbit-records-1.git
-cd rad-rabbit-records-1
-npm run dev     # npx serve . — or just double-click index.html
-```
-
-A run moves: splash → create account or log in (any email, any 6-character
+The flow: splash → create account or log in (any email, any 6-character
 password, or **Continue as guest**) → three how-to pages → listener or artist role →
 at least three moods → the app. Progress is kept in `localStorage`, so a
 refresh resumes from the same point; **Restart** under the phone (desktop only)

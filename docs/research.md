@@ -1,9 +1,7 @@
 # Research
 
-The full research report lives in the Claude project ("Music APP" →
-`claude/music-app-research-report-2026-10.md`). It is long, heavily sourced and careful
-about what is and is not evidenced. This file holds the parts the product and its copy
-rely on, with the caveats attached.
+The parts of the underlying research that the product and its copy rely on,
+with the caveats attached.
 
 ## The rule
 
