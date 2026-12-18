@@ -6,9 +6,9 @@
 <p align="center"><b>A discovery app for independent and emerging artists — found, not pushed.</b></p>
 
 <p align="center">
-  Final-year Design &amp; Marketing project · Kingston School of Art · 2026/27
+Kingston School of Art · 2027
   <br>
-  6-person team project — this repo covers the UX/UI design and front-end prototype
+  6-person team project — this repo covers the user research analysis, usability test result, UX/UI design and front-end prototype
   <br>
   <a href="https://rad-rabbit-records.netlify.app">Live prototype</a> ·
   <a href="#running-it">Run it locally</a>
