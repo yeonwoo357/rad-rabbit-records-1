@@ -31,6 +31,17 @@ collected results" screen parses the sheet back into three tables.
 | `steps.csv` | One row per tester per task-step: reached, time, taps |
 | `comments.csv` | The free-text comments, pulled out separately for quoting |
 
+## Schema
+
+Three tables (`schema.sql`), joined on `session`:
+
+- **`sessions`** — one row per tester (13): device, viewport, overall rating, free-text feedback
+- **`tasks`** — one row per tester per task (26): completed, gave up, time, taps, self-reported ease
+- **`steps`** — one row per tester per task step (117): reached, time, taps
+
+`sessions` 1 : `tasks` many : `steps` many. `queries.sql` filters each by
+`task` / `step` name and keeps only `included = 'Y'` rows before aggregating.
+
 Session IDs are the test tool's own anonymous identifiers — no participant
 names or contact details are in this repo. Two of the 13 received sessions
 are flagged `included = N`: the tester tapped "Done" on a task without

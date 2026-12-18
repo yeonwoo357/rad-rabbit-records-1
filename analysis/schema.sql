@@ -1,5 +1,5 @@
 -- Schema for the usability-test results, loaded from sessions.csv,
--- tasks.csv and steps.csv by build_db.py.
+-- tasks.csv and steps.csv by load.sql.
 
 CREATE TABLE sessions (
     session          TEXT PRIMARY KEY,
